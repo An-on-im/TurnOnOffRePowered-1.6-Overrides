@@ -1,5 +1,6 @@
 # [Turn It On and Off - RePowered](https://steamcommunity.com/sharedfiles/filedetails/?id=2228219259)
-
+
+
 ![Image](https://img.litet.net/logos/Self-Info.png)
 
 # Why not both?
@@ -30,6 +31,7 @@ Its safe to add and remove from saves, and should not affect performance any mor
 - French translation added, thanks qux!
 - Russian translation added, thanks Reiquard!
 - As of 1.6, this mod no longer requires HugsLib, thanks to Zaljerem!
+- Added a new Devices tab in settings with a sortable, searchable table of all supported buildings
 
 If you want, you can use this along with my patch-pack for RePower:
 https://steamcommunity.com/sharedfiles/filedetails/?id=1836577627
